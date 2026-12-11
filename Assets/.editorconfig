@@ -1,0 +1,5 @@
+# Unity null coalescing
+dotnet_diagnostic.UNT0007.severity = none
+
+# Unity null propagation
+dotnet_diagnostic.UNT0008.severity = none

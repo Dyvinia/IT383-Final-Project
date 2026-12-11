@@ -18,8 +18,8 @@ RenderTexture:
   m_MipCount: -1
   m_DepthStencilFormat: 92
   m_ColorFormat: 4
-  m_MipMap: 0
-  m_GenerateMips: 1
+  m_MipMap: 1
+  m_GenerateMips: 0
   m_SRGB: 1
   m_UseDynamicScale: 0
   m_UseDynamicScaleExplicit: 0
