@@ -20,7 +20,7 @@ RenderSettings:
   m_FogDensity: 0.001
   m_LinearFogStart: 0
   m_LinearFogEnd: 300
-  m_AmbientSkyColor: {r: 0.110716365, g: 0.1200263, b: 0.13988742, a: 1}
+  m_AmbientSkyColor: {r: 0.192, g: 0.17760001, b: 0.17760001, a: 1}
   m_AmbientEquatorColor: {r: 0.049891636, g: 0.0567189, b: 0.061684176, a: 1}
   m_AmbientGroundColor: {r: 0.015098961, g: 0.013716691, b: 0.011140845, a: 1}
   m_AmbientIntensity: 1
@@ -658,6 +658,46 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 1781894620201033914, guid: cd77153fb2814c04b82531edfeb8512e, type: 3}
+      propertyPath: Saturation
+      value: 1.5
+      objectReference: {fileID: 0}
+    - target: {fileID: 1781894620201033914, guid: cd77153fb2814c04b82531edfeb8512e, type: 3}
+      propertyPath: RefreshRate
+      value: 4
+      objectReference: {fileID: 0}
+    - target: {fileID: 1781894620201033914, guid: cd77153fb2814c04b82531edfeb8512e, type: 3}
+      propertyPath: MaxIntensity
+      value: 75
+      objectReference: {fileID: 0}
+    - target: {fileID: 6590438703535778042, guid: cd77153fb2814c04b82531edfeb8512e, type: 3}
+      propertyPath: m_Range
+      value: 1.75
+      objectReference: {fileID: 0}
+    - target: {fileID: 6590438703535778042, guid: cd77153fb2814c04b82531edfeb8512e, type: 3}
+      propertyPath: m_Color.b
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 6590438703535778042, guid: cd77153fb2814c04b82531edfeb8512e, type: 3}
+      propertyPath: m_Color.g
+      value: 0.4575472
+      objectReference: {fileID: 0}
+    - target: {fileID: 6590438703535778042, guid: cd77153fb2814c04b82531edfeb8512e, type: 3}
+      propertyPath: m_Color.r
+      value: 0.55485547
+      objectReference: {fileID: 0}
+    - target: {fileID: 6590438703535778042, guid: cd77153fb2814c04b82531edfeb8512e, type: 3}
+      propertyPath: m_Intensity
+      value: 0.25
+      objectReference: {fileID: 0}
+    - target: {fileID: 6590438703535778042, guid: cd77153fb2814c04b82531edfeb8512e, type: 3}
+      propertyPath: m_SpotAngle
+      value: 179
+      objectReference: {fileID: 0}
+    - target: {fileID: 6590438703535778042, guid: cd77153fb2814c04b82531edfeb8512e, type: 3}
+      propertyPath: m_InnerSpotAngle
+      value: 80
+      objectReference: {fileID: 0}
     - target: {fileID: 7206710798882903498, guid: cd77153fb2814c04b82531edfeb8512e, type: 3}
       propertyPath: m_LocalPosition.x
       value: 3.1
