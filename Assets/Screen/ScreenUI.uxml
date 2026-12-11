@@ -1,0 +1,5 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" authoring-id="171533245">
+    <ui:VisualElement name="desktop" style="flex-grow: 1; flex-direction: column; background-color: rgb(0, 0, 0);">
+        <ui:TextElement name="test" text="test" style="color: rgb(255, 255, 255); -unity-text-align: upper-center; font-size: 85px;"/>
+    </ui:VisualElement>
+</ui:UXML>
