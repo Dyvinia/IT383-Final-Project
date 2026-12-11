@@ -46,9 +46,7 @@ public class ScreenLight : MonoBehaviour {
             if (ScreenDisplay.IsCreated()) {
                 ScreenDisplay.GenerateMips();
 
-                var request = AsyncGPUReadback.Request(
-                    ScreenDisplay, ScreenDisplay.mipmapCount - 3
-                );
+                AsyncGPUReadbackRequest request = AsyncGPUReadback.Request(ScreenDisplay, ScreenDisplay.mipmapCount - 2);
 
                 while (!request.done)
                     yield return null;
