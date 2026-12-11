@@ -167,6 +167,7 @@ GameObject:
   - component: {fileID: 450753639}
   - component: {fileID: 450753643}
   - component: {fileID: 450753642}
+  - component: {fileID: 450753644}
   m_Layer: 0
   m_Name: Main Camera
   m_TagString: MainCamera
@@ -255,7 +256,7 @@ MonoBehaviour:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 450753637}
-  m_Enabled: 1
+  m_Enabled: 0
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 618b0e3f6c65dd247a4a016150006c57, type: 3}
   m_Name: 
@@ -309,6 +310,33 @@ MonoBehaviour:
     m_VarianceClampScale: 0.9
     m_ContrastAdaptiveSharpening: 0
   m_Version: 2
+--- !u!114 &450753644
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 450753637}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 768caa61b8ea42db86b00598f38fc2a5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::DeskCamera
+  Screen: {fileID: 450753645}
+  FocusedFov: 40
+  RoomFov: 70
+  FocusedSensitivity: 0.025
+  RoomSensitivity: 0.05
+  FocusAngle: 15
+  RoomAngle: 40
+  EdgeSensitivity: 0.2
+  EdgeZone: 0.05
+  ReleaseStretch: 0.15
+--- !u!4 &450753645 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 1386036606909532455, guid: cd77153fb2814c04b82531edfeb8512e, type: 3}
+  m_PrefabInstance: {fileID: 1553742275}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &884071954
 GameObject:
   m_ObjectHideFlags: 0

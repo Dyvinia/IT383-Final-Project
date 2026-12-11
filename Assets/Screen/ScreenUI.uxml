@@ -2,5 +2,6 @@
     <ui:VisualElement name="desktop" style="flex-grow: 1; flex-direction: column; background-color: rgb(0, 0, 0);">
         <ui:Image name="background" source="project://database/Assets/Screen/Textures/background.jpg?fileID=2800000&amp;guid=e913a1cbac0d43149a0f8bbc0b3e40ec&amp;type=3#background" scale-mode="ScaleAndCrop" style="position: absolute; top: 0; left: 0; bottom: 0; right: 0; opacity: 0.19;"/>
         <ui:TextElement name="test" text="test" style="color: rgb(255, 255, 255); -unity-text-align: upper-center; font-size: 85px;"/>
+        <ui:Image name="monitor-pointer" picking-mode="Ignore" source="project://database/Assets/Screen/Textures/MonitorPointer.png?fileID=2800000&amp;guid=9545cfc19f044c128b7dfd9e92e2719d&amp;type=3#MonitorPointer" scale-mode="ScaleToFit" style="position: absolute; width: 10px; height: 16px; display: none;"/>
     </ui:VisualElement>
 </ui:UXML>
