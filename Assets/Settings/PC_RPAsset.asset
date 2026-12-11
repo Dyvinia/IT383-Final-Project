@@ -78,8 +78,8 @@ MonoBehaviour:
   m_NumIterationsEnclosingSphere: 64
   m_SoftShadowQuality: 3
   m_SoftShadowKernelRadiusPercent: 0
-  m_MainLightShadowsPCSS: 0
-  m_AdditionalLightShadowsPCSS: 0
+  m_MainLightShadowsPCSS: 1
+  m_AdditionalLightShadowsPCSS: 1
   m_AdditionalLightsCookieResolution: 2048
   m_AdditionalLightsCookieFormat: 3
   m_UseSRPBatcher: 1
