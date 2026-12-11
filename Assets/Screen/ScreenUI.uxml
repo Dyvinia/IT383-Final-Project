@@ -1,7 +1,10 @@
-<ui:UXML xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" authoring-id="171533245">
+<ui:UXML xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" authoring-id="171533245" editor-extension-mode="False">
+    <Style src="project://database/Assets/Screen/ScreenUI.uss?fileID=7433441132597879392&amp;guid=0676d2470d88a5643b3ce478867c33fa&amp;type=3#ScreenUI"/>
     <ui:VisualElement name="desktop" style="flex-grow: 1; flex-direction: column; background-color: rgb(0, 0, 0);">
         <ui:Image name="background" source="project://database/Assets/Screen/Textures/background.jpg?fileID=2800000&amp;guid=e913a1cbac0d43149a0f8bbc0b3e40ec&amp;type=3#background" scale-mode="ScaleAndCrop" style="position: absolute; top: 0; left: 0; bottom: 0; right: 0; opacity: 0.19;"/>
-        <ui:TextElement name="test" text="test" style="color: rgb(255, 255, 255); -unity-text-align: upper-center; font-size: 85px;"/>
-        <ui:Image name="monitor-pointer" picking-mode="Ignore" source="project://database/Assets/Screen/Textures/MonitorPointer.png?fileID=2800000&amp;guid=9545cfc19f044c128b7dfd9e92e2719d&amp;type=3#MonitorPointer" scale-mode="ScaleToFit" style="position: absolute; width: 10px; height: 16px; display: none;"/>
+        <ui:VisualElement name="taskbar" style="position: absolute; bottom: 0; right: 0; left: 0; height: 13px; padding-bottom: 1px; background-color: rgba(0, 0, 0, 0.239); filter: none; backdrop-filter: blur(1.37); border-top-width: 1px; border-right-width: 0; border-bottom-width: 0; border-left-width: 0; border-top-color: rgba(255, 255, 255, 0.008); border-right-color: rgba(255, 255, 255, 0.008); border-bottom-color: rgba(255, 255, 255, 0.008); border-left-color: rgba(255, 255, 255, 0.008); flex-direction: row; flex-shrink: 0; align-items: center;">
+            <ui:Button text="" name="start" class="taskbar-button" style="width: 10px; height: 10px; background-image: url(&quot;project://database/Assets/Screen/Textures/StartWhite.png?fileID=2800000&amp;guid=8808b5b6122084c4f89f9a3efbaed0e2&amp;type=3#StartWhite&quot;);"/>
+        </ui:VisualElement>
     </ui:VisualElement>
+    <ui:Image name="monitor-pointer" picking-mode="Ignore" source="project://database/Assets/Screen/Textures/MonitorPointer.png?fileID=2800000&amp;guid=9545cfc19f044c128b7dfd9e92e2719d&amp;type=3#MonitorPointer" scale-mode="ScaleToFit" style="position: absolute; width: 10px; height: 16px; display: none;"/>
 </ui:UXML>

@@ -1,0 +1,26 @@
+.taskbar-button {
+    background-color: rgba(255, 255, 255, 0);
+    background-size: 8px 8px;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    border-width: 0;
+    border-radius: 2px;
+    padding: 0;
+    margin: 0;
+    margin-left: 2px;
+
+    scale: 1 1;
+    transition-property: background-color, scale;
+    transition-duration: 120ms, 90ms;
+    transition-timing-function: ease-out;
+}
+
+.taskbar-button:hover {
+    background-color: rgba(206, 181, 255, 0.025);
+}
+
+.taskbar-button:active {
+    background-color: rgba(206, 181, 255, 0.05);
+    scale: 0.8 0.8;
+}
