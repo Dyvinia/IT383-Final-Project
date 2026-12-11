@@ -9,7 +9,7 @@ public class ScreenLight : MonoBehaviour {
     public float MaxIntensity = 8;
     public float RefreshRate = 4;
     public float Smoothing = 12;
-    public float Saturation = 2;
+    public float Saturation = 1.25f;
 
     Light screenLight;
 

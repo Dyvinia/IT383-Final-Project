@@ -156,7 +156,7 @@ MonoBehaviour:
   MaxIntensity: 10
   RefreshRate: 2
   Smoothing: 12
-  Saturation: 2
+  Saturation: 1.25
 --- !u!1 &5890023922852174954
 GameObject:
   m_ObjectHideFlags: 0
