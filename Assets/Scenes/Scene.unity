@@ -332,6 +332,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9540c29b60ba4a908e283f6ab6d37536, type: 3}
   m_Name:
   m_EditorClassIdentifier: Assembly-CSharp::Desktop
+  DebugWindow: {fileID: 9197481963319205126, guid: 08c7d6362a8f8f274142d8c4fa8e1aff, type: 3}
 --- !u!1 &884071954
 GameObject:
   m_ObjectHideFlags: 0

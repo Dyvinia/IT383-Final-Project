@@ -167,6 +167,13 @@ public class DeskCamera : MonoBehaviour {
         }
     }
 
+    void OnGUI() {
+        if (Event.current.type != EventType.Repaint || !float.IsNaN(pointerPosition.x) || !Application.isFocused || UnityEngine.Cursor.lockState != CursorLockMode.Locked)
+            return;
+
+        GUI.DrawTexture(new Rect(UnityEngine.Screen.width * 0.5f - 2, UnityEngine.Screen.height * 0.5f - 2, 4, 4), Texture2D.whiteTexture);
+    }
+
     void GetPointer(PanelRenderer panel, VisualElement root, int version) {
         pointer = root.Q<Image>("monitor-pointer");
     }

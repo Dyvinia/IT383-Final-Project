@@ -1,6 +1,8 @@
 <ui:UXML xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" authoring-id="165227321" editor-extension-mode="False">
     <Style src="project://database/Assets/Screen/ScreenUI.uss?fileID=7433441132597879392&amp;guid=0676d2470d88a5643b3ce478867c33fa&amp;type=3#ScreenUI"/>
-    <ui:VisualElement class="window-content">
-        <ui:Label name="mod-name" text="My Mod" enable-rich-text="false"/>
+    <ui:VisualElement name="project-content" class="window-content" style="width: 184px; height: 58px; flex-shrink: 0;">
+        <ui:Label name="mod-name" text="My Mod" enable-rich-text="false" style="margin-bottom: 6px; overflow: hidden; white-space: nowrap; text-overflow: ellipsis;"/>
+        <ui:Label name="project-status" text="Ready to compile." class="small-text"/>
+        <ui:Button name="compile" text="Compile" class="desktop-button"/>
     </ui:VisualElement>
 </ui:UXML>

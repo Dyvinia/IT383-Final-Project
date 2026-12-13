@@ -4,16 +4,16 @@
     <Style src="project://database/Assets/Screen/ScreenUI.uss?fileID=7433441132597879392&amp;guid=0676d2470d88a5643b3ce478867c33fa&amp;type=3#ScreenUI"/>
     <ui:VisualElement name="desktop" style="flex-grow: 1; flex-direction: column; background-color: rgb(0, 0, 0);">
         <ui:Image name="background" source="project://database/Assets/Screen/Textures/Wallpapers/Retro.jpeg?fileID=2800000&amp;guid=2da2ddabbf2596c4a9a3b83f76529361&amp;type=3#Retro" scale-mode="ScaleAndCrop" style="position: absolute; top: 0; left: 0; bottom: 0; right: 0; opacity: 0.19;"/>
-        <ui:VisualElement name="mod-developer" class="window" style="left: 25px; right: 25px; top: 18px;">
-            <ui:VisualElement name="titlebar" style="flex-direction: row; align-items: center; height: 15px;">
-                <ui:Label name="window-title" text="Mod Developer" style="flex-grow: 1;"/>
-                <ui:Button name="window-close" text="X"/>
+        <ui:VisualElement name="mod-developer" class="window" style="align-self: center;">
+            <ui:VisualElement name="titlebar" style="flex-direction: row; align-items: center; height: 13px; flex-shrink: 0; padding-left: 5px;">
+                <ui:Label name="window-title" text="Mod Developer" style="flex-grow: 1; align-self: stretch; margin: 0; padding: 0 0 1px; -unity-text-align: middle-left;"/>
+                <ui:Button name="window-close" text="X" style="width: 13px; height: 13px; min-width: 0; min-height: 0; margin: 0; padding: 0; border-width: 0; border-radius: 0; -unity-text-align: middle-center;"/>
             </ui:VisualElement>
             <ui:Instance template="NewProject" name="new-project"/>
             <ui:Instance template="Project" name="project" style="display: none;"/>
         </ui:VisualElement>
-        <ui:VisualElement name="start-menu" class="window" style="left: 2px; bottom: 14px; width: 99px;">
-            <ui:Button text="Mod Developer" name="open-modding" style="-unity-text-align: middle-left;"/>
+        <ui:VisualElement name="start-menu" class="window" style="left: 2px; bottom: 14px; width: 99px; padding: 2px;">
+            <ui:Button text="Mod Developer" name="open-modding" class="desktop-button"/>
         </ui:VisualElement>
         <ui:VisualElement name="taskbar" style="position: absolute; bottom: 0; right: 0; left: 0; height: 13px; padding-bottom: 1px; background-color: rgba(0, 0, 0, 0.502); filter: none; backdrop-filter: blur(4); border-top-width: 1px; border-right-width: 0; border-bottom-width: 0; border-left-width: 0; border-top-color: rgba(255, 255, 255, 0.008); border-right-color: rgba(255, 255, 255, 0.008); border-bottom-color: rgba(255, 255, 255, 0.008); border-left-color: rgba(255, 255, 255, 0.008); flex-direction: row; flex-shrink: 0; align-items: center;">
             <ui:Button text="" name="start" class="taskbar-button" style="width: 10px; height: 10px; background-image: url(&quot;project://database/Assets/Screen/Textures/StartWhite.png?fileID=2800000&amp;guid=8808b5b6122084c4f89f9a3efbaed0e2&amp;type=3#StartWhite&quot;);"/>

@@ -16,17 +16,25 @@
     transition-timing-function: ease-out;
 }
 
-.taskbar-button:hover {
+.taskbar-button:hover, .desktop-button:hover, #open-modding:hover, #window-close:hover {
     background-color: rgba(206, 181, 255, 0.025);
 }
 
-.taskbar-button:active {
+.taskbar-button:active, .desktop-button:active, #open-modding:active, #window-close:active {
     background-color: rgba(206, 181, 255, 0.05);
+}
+
+.taskbar-button:active {
     scale: 0.8 0.8;
 }
 
-#desktop, .window-content, .window .unity-text-element, .window .unity-base-text-field__input {
-    -unity-font-definition: url("project://database/Assets/Screen/Tiny5-Regular.asset?fileID=11400000&guid=720341499f192f246b3763b5e64bf00e&type=2#Tiny5-Regular");
+#desktop, .window-content {
+    --text-color: rgb(225, 226, 230);
+    --control-border: rgba(255, 255, 255, 0.085);
+}
+
+#desktop, .window-content, .window-content .unity-text-element, .window-content .unity-base-text-field__input {
+    -unity-font-definition: url("project://database/Assets/Fonts/Tiny5-Regular.asset?fileID=11400000&guid=720341499f192f246b3763b5e64bf00e&type=2#Tiny5-Regular");
     -unity-font-style: normal;
     font-size: 8px;
 }
@@ -34,49 +42,100 @@
 .window {
     position: absolute;
     display: none;
-    background-color: rgba(0, 0, 0, 0.502);
-    backdrop-filter: blur(4);
-    color: white;
+    color: var(--text-color);
 }
 
-#window-title {
-    margin: 0 4px;
-    padding: 0;
-    -unity-text-align: middle-left;
+#start-menu, #titlebar {
+    background-color: rgba(0, 0, 0, 0.502);
+    filter: none;
+    backdrop-filter: blur(4);
+}
+
+#mod-developer {
+    top: 13px;
+    border-width: 1px;
+    border-color: rgba(255, 255, 255, 0.008);
+}
+
+#mod-developer.wide-window {
+    top: 4px;
+}
+
+#window-close {
+    background-color: transparent;
 }
 
 .window-content {
     background-color: rgb(25, 27, 34);
     padding: 6px;
+    color: var(--text-color);
 }
 
-.window .unity-button, #project-name .unity-base-text-field__input {
+.window-content .unity-label {
+    margin: 0 0 4px;
+    padding: 0;
+    white-space: normal;
+}
+
+.desktop-button, #project-name .unity-base-text-field__input {
     height: 14px;
     min-height: 0;
-    color: white;
+    color: var(--text-color);
+    border-width: 1px;
+    border-color: var(--control-border);
     border-radius: 0;
-    margin: 0;
-    padding: 0 4px;
 }
 
-.window .unity-button {
-    background-color: rgb(43, 45, 56);
+.desktop-button {
+    min-width: 53px;
+    flex-shrink: 0;
+    margin: 2px 0 0;
+    padding: 0 5px;
+    background-color: rgba(206, 181, 255, 0.014);
+    -unity-text-align: middle-center;
+}
+
+#open-modding {
     border-width: 0;
-}
-
-.window .unity-button:hover {
-    background-color: rgb(64, 60, 82);
+    margin: 0;
+    background-color: transparent;
+    -unity-text-align: middle-left;
 }
 
 .window-content .desktop-button {
     align-self: flex-start;
 }
 
-#project-name {
-    margin: 4px 0;
+#project-name .unity-base-text-field__input {
+    padding: 0 3px;
+    background-color: rgba(0, 0, 0, 0.28);
+    -unity-text-align: middle-left;
 }
 
-#project-name .unity-base-text-field__input {
-    background-color: rgb(14, 16, 22);
-    -unity-text-align: middle-left;
+#project-name .unity-base-text-field__input:focus {
+    border-color: rgba(206, 181, 255, 0.30);
+}
+
+.window-content .small-text {
+    color: rgb(174, 177, 185);
+}
+
+#bug-area {
+    background-color: rgba(0, 0, 0, 0.32);
+    border-width: 1px;
+    border-color: var(--control-border);
+}
+
+.screen-bug {
+    background-image: url("project://database/Assets/Screen/Textures/Bugs/Bug1.png?fileID=2800000&guid=961d3ba856af4dd7b38c153ad99923a8&type=3#Bug1");
+    background-size: 14px 14px;
+    background-repeat: no-repeat;
+}
+
+.screen-bug.bug-step {
+    background-image: url("project://database/Assets/Screen/Textures/Bugs/Bug2.png?fileID=2800000&guid=ad542078a5b940f4af030ec1ea9013bb&type=3#Bug2");
+}
+
+.screen-bug.bug-splat {
+    background-image: url("project://database/Assets/Screen/Textures/Bugs/BugKill.png?fileID=2800000&guid=75b6783c4bbe4edfb3be94ca35421b02&type=3#BugKill");
 }
