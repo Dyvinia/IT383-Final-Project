@@ -24,3 +24,59 @@
     background-color: rgba(206, 181, 255, 0.05);
     scale: 0.8 0.8;
 }
+
+#desktop, .window-content, .window .unity-text-element, .window .unity-base-text-field__input {
+    -unity-font-definition: url("project://database/Assets/Screen/Tiny5-Regular.asset?fileID=11400000&guid=720341499f192f246b3763b5e64bf00e&type=2#Tiny5-Regular");
+    -unity-font-style: normal;
+    font-size: 8px;
+}
+
+.window {
+    position: absolute;
+    display: none;
+    background-color: rgba(0, 0, 0, 0.502);
+    backdrop-filter: blur(4);
+    color: white;
+}
+
+#window-title {
+    margin: 0 4px;
+    padding: 0;
+    -unity-text-align: middle-left;
+}
+
+.window-content {
+    background-color: rgb(25, 27, 34);
+    padding: 6px;
+}
+
+.window .unity-button, #project-name .unity-base-text-field__input {
+    height: 14px;
+    min-height: 0;
+    color: white;
+    border-radius: 0;
+    margin: 0;
+    padding: 0 4px;
+}
+
+.window .unity-button {
+    background-color: rgb(43, 45, 56);
+    border-width: 0;
+}
+
+.window .unity-button:hover {
+    background-color: rgb(64, 60, 82);
+}
+
+.window-content .desktop-button {
+    align-self: flex-start;
+}
+
+#project-name {
+    margin: 4px 0;
+}
+
+#project-name .unity-base-text-field__input {
+    background-color: rgb(14, 16, 22);
+    -unity-text-align: middle-left;
+}

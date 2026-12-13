@@ -167,6 +167,7 @@ GameObject:
   - component: {fileID: 450753639}
   - component: {fileID: 450753643}
   - component: {fileID: 450753644}
+  - component: {fileID: 450753647}
   m_Layer: 0
   m_Name: Main Camera
   m_TagString: MainCamera
@@ -305,20 +306,32 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DeskCamera
   Screen: {fileID: 450753645}
-  FocusedFov: 38
-  RoomFov: 74
-  FocusedSensitivity: 0.025
-  RoomSensitivity: 0.05
+  FocusedFov: 40
+  RoomFov: 75
+  FocusedSensitivity: 0.02
+  RoomSensitivity: 0.04
   FocusAngle: 15
   RoomAngle: 40
-  EdgeSensitivity: 0.2
-  EdgeZone: 0.1
-  ReleaseStretch: 0.15
+  EdgeSensitivity: 0.15
+  EdgeZone: 0.075
+  ReleaseStretch: 0.125
 --- !u!4 &450753645 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 1386036606909532455, guid: cd77153fb2814c04b82531edfeb8512e, type: 3}
   m_PrefabInstance: {fileID: 1553742275}
   m_PrefabAsset: {fileID: 0}
+--- !u!114 &450753647
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 450753637}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9540c29b60ba4a908e283f6ab6d37536, type: 3}
+  m_Name:
+  m_EditorClassIdentifier: Assembly-CSharp::Desktop
 --- !u!1 &884071954
 GameObject:
   m_ObjectHideFlags: 0
@@ -658,17 +671,33 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 246278494360664028, guid: cd77153fb2814c04b82531edfeb8512e, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.0436195
+      objectReference: {fileID: 0}
+    - target: {fileID: 246278494360664028, guid: cd77153fb2814c04b82531edfeb8512e, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0.99904823
+      objectReference: {fileID: 0}
+    - target: {fileID: 246278494360664028, guid: cd77153fb2814c04b82531edfeb8512e, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 175
+      objectReference: {fileID: 0}
+    - target: {fileID: 1781894620201033914, guid: cd77153fb2814c04b82531edfeb8512e, type: 3}
+      propertyPath: Smoothing
+      value: 8
+      objectReference: {fileID: 0}
     - target: {fileID: 1781894620201033914, guid: cd77153fb2814c04b82531edfeb8512e, type: 3}
       propertyPath: Saturation
-      value: 1.5
+      value: 1.75
       objectReference: {fileID: 0}
     - target: {fileID: 1781894620201033914, guid: cd77153fb2814c04b82531edfeb8512e, type: 3}
       propertyPath: RefreshRate
-      value: 4
+      value: 10
       objectReference: {fileID: 0}
     - target: {fileID: 1781894620201033914, guid: cd77153fb2814c04b82531edfeb8512e, type: 3}
       propertyPath: MaxIntensity
-      value: 75
+      value: 100
       objectReference: {fileID: 0}
     - target: {fileID: 6590438703535778042, guid: cd77153fb2814c04b82531edfeb8512e, type: 3}
       propertyPath: m_Range
@@ -692,11 +721,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 6590438703535778042, guid: cd77153fb2814c04b82531edfeb8512e, type: 3}
       propertyPath: m_SpotAngle
-      value: 179
+      value: 170
       objectReference: {fileID: 0}
     - target: {fileID: 6590438703535778042, guid: cd77153fb2814c04b82531edfeb8512e, type: 3}
       propertyPath: m_InnerSpotAngle
-      value: 80
+      value: 90
       objectReference: {fileID: 0}
     - target: {fileID: 7206710798882903498, guid: cd77153fb2814c04b82531edfeb8512e, type: 3}
       propertyPath: m_LocalPosition.x

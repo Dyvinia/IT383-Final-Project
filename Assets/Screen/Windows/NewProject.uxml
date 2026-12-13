@@ -1,0 +1,8 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" authoring-id="348327739" editor-extension-mode="False">
+    <Style src="project://database/Assets/Screen/ScreenUI.uss?fileID=7433441132597879392&amp;guid=0676d2470d88a5643b3ce478867c33fa&amp;type=3#ScreenUI"/>
+    <ui:VisualElement class="window-content">
+        <ui:Label text="Mod Website"/>
+        <ui:TextField name="project-name" value="My Mod" max-length="24"/>
+        <ui:Button name="create-project" text="Create project" class="desktop-button"/>
+    </ui:VisualElement>
+</ui:UXML>
