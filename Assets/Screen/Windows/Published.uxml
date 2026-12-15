@@ -1,0 +1,13 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" authoring-id="-2132439649" editor-extension-mode="False">
+    <Style src="project://database/Assets/Screen/ScreenUI.uss?fileID=7433441132597879392&amp;guid=0676d2470d88a5643b3ce478867c33fa&amp;type=3#ScreenUI"/>
+    <ui:VisualElement name="published-content" class="window-content" style="width: 200px; height: 67px; flex-shrink: 0;">
+        <ui:Label name="site-address" text="Mod Website / Mods" class="small-text" style="height: 12px; padding: 0 4px; margin-bottom: 5px; background-color: rgba(0, 0, 0, 0.28); -unity-text-align: middle-left;"/>
+        <ui:VisualElement name="mod-listing" style="padding: 5px; background-color: rgba(255, 255, 255, 0.025);">
+            <ui:Label name="listing-name" text="My Mod" enable-rich-text="false" style="margin: 0; overflow: hidden; white-space: nowrap; text-overflow: ellipsis;"/>
+            <ui:VisualElement name="listing-details" style="flex-direction: row; justify-content: space-between; margin-top: 4px; padding-top: 4px; border-top-width: 1px; border-top-color: rgba(255, 255, 255, 0.085);">
+                <ui:Label name="listing-version" text="Version 1.0" class="small-text" style="margin: 0;"/>
+                <ui:Label name="listing-status" text="Published" style="margin: 0; color: rgb(172, 221, 182);"/>
+            </ui:VisualElement>
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>

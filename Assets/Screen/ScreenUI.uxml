@@ -1,6 +1,11 @@
 <ui:UXML xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" authoring-id="171533245" editor-extension-mode="False">
     <ui:Template name="NewProject" src="project://database/Assets/Screen/Windows/NewProject.uxml?fileID=9197481963319205126&amp;guid=c1f7f7e640cb80f33fe2d996ae89e982&amp;type=3#NewProject"/>
     <ui:Template name="Project" src="project://database/Assets/Screen/Windows/Project.uxml?fileID=9197481963319205126&amp;guid=09e64007d6694a248dbab5cb250929a6&amp;type=3#Project"/>
+    <ui:Template name="BuildFailed" src="project://database/Assets/Screen/Windows/BuildFailed.uxml?fileID=9197481963319205126&amp;guid=e06f3eda81a3ec9f4997d95dbc9d0009&amp;type=3#BuildFailed"/>
+    <ui:Template name="DebugClear" src="project://database/Assets/Screen/Windows/DebugClear.uxml?fileID=9197481963319205126&amp;guid=9b165424d6fe6a278ae7a9f2bdae59f7&amp;type=3#DebugClear"/>
+    <ui:Template name="FirstPassClear" src="project://database/Assets/Screen/Windows/FirstPassClear.uxml?fileID=9197481963319205126&amp;guid=63a4f423f4a923c91fe965960c609fe9&amp;type=3#FirstPassClear"/>
+    <ui:Template name="Published" src="project://database/Assets/Screen/Windows/Published.uxml?fileID=9197481963319205126&amp;guid=b582e77a8a944c82010a45915a321032&amp;type=3#Published"/>
+    <ui:Template name="ReleaseReady" src="project://database/Assets/Screen/Windows/ReleaseReady.uxml?fileID=9197481963319205126&amp;guid=381187d42dae9a771a53cf3dc38474c1&amp;type=3#ReleaseReady"/>
     <Style src="project://database/Assets/Screen/ScreenUI.uss?fileID=7433441132597879392&amp;guid=0676d2470d88a5643b3ce478867c33fa&amp;type=3#ScreenUI"/>
     <ui:VisualElement name="desktop" style="flex-grow: 1; flex-direction: column; background-color: rgb(0, 0, 0);">
         <ui:Image name="background" source="project://database/Assets/Screen/Textures/Wallpapers/Retro.jpeg?fileID=2800000&amp;guid=2da2ddabbf2596c4a9a3b83f76529361&amp;type=3#Retro" scale-mode="ScaleAndCrop" style="position: absolute; top: 0; left: 0; bottom: 0; right: 0; opacity: 0.19;"/>
@@ -11,6 +16,11 @@
             </ui:VisualElement>
             <ui:Instance template="NewProject" name="new-project"/>
             <ui:Instance template="Project" name="project" style="display: none;"/>
+            <ui:Instance template="BuildFailed" name="build-failed" style="display: none;"/>
+            <ui:Instance template="DebugClear" name="debug-clear" style="display: none;"/>
+            <ui:Instance template="FirstPassClear" name="first-pass-clear" style="display: none;"/>
+            <ui:Instance template="Published" name="published" style="display: none;"/>
+            <ui:Instance template="ReleaseReady" name="release-ready" style="display: none;"/>
         </ui:VisualElement>
         <ui:VisualElement name="start-menu" class="window" style="left: 2px; bottom: 14px; width: 99px; padding: 2px;">
             <ui:Button text="Mod Developer" name="open-modding" class="desktop-button"/>

@@ -1,0 +1,8 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" authoring-id="-1876315205" editor-extension-mode="False">
+    <Style src="project://database/Assets/Screen/ScreenUI.uss?fileID=7433441132597879392&amp;guid=0676d2470d88a5643b3ce478867c33fa&amp;type=3#ScreenUI"/>
+    <ui:VisualElement name="build-failed-content" class="window-content" style="width: 184px; height: 67px; flex-shrink: 0;">
+        <ui:Label name="overheated" text="CPU overheated."/>
+        <ui:Label name="failure-details" text="The build ended before publishing." class="small-text"/>
+        <ui:Button name="start-over" text="Start over" class="desktop-button"/>
+    </ui:VisualElement>
+</ui:UXML>

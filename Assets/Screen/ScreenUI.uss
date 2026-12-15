@@ -120,6 +120,18 @@
     color: rgb(174, 177, 185);
 }
 
+.failed-window #window-title {
+    color: rgb(237, 153, 150);
+}
+
+#heat-level {
+    background-color: rgb(194, 119, 65);
+}
+
+#heat-level.hot {
+    background-color: rgb(211, 64, 53);
+}
+
 #bug-area {
     background-color: rgba(0, 0, 0, 0.32);
     border-width: 1px;

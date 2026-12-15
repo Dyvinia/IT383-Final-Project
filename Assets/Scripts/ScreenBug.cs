@@ -11,9 +11,9 @@ public class ScreenBug : VisualElement {
 
     float hitTime = -1;
 
-    public ScreenBug(int i, Action clicked) {
+    public ScreenBug(int i, int pass, Action<int> clicked) {
         index = i;
-        speed = 1.25f + i * 0.11f;
+        speed = 0.9f + i * 0.11f + pass * 0.35f;
 
         name = $"bug-{i + 1}";
         style.position = Position.Absolute;
@@ -31,7 +31,7 @@ public class ScreenBug : VisualElement {
             style.rotate = new Rotate(new Angle(0));
             RemoveFromClassList("bug-step");
             AddToClassList("bug-splat");
-            clicked();
+            clicked(index);
         });
     }
 

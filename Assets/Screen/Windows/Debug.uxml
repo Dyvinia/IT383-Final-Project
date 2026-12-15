@@ -1,7 +1,16 @@
 <ui:UXML xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" authoring-id="521245523" editor-extension-mode="False">
     <Style src="project://database/Assets/Screen/ScreenUI.uss?fileID=7433441132597879392&amp;guid=0676d2470d88a5643b3ce478867c33fa&amp;type=3#ScreenUI"/>
     <ui:VisualElement name="debug-content" class="window-content" style="width: 218px; height: 110px; flex-shrink: 0;">
-        <ui:Label name="bug-count" text="Click bugs (5 left)" class="small-text"/>
+        <ui:VisualElement name="debug-status" style="flex-direction: row; align-items: center; justify-content: space-between;">
+            <ui:Label name="bug-count" text="Click bugs (5 left)" class="small-text"/>
+            <ui:Label name="pass-number" text="PASS 1/2" class="small-text"/>
+        </ui:VisualElement>
+        <ui:VisualElement name="heat-status" style="flex-direction: row; align-items: center; justify-content: space-between; margin-bottom: 4px;">
+            <ui:Label name="heat-label" text="CPU TEMP" style="margin: 0;"/>
+            <ui:VisualElement name="heat-track" style="width: 100px; height: 7px; border-width: 1px; border-color: rgba(255, 255, 255, 0.1); background-color: rgba(0, 0, 0, 0.28);">
+                <ui:VisualElement name="heat-level" style="width: 14%; height: 5px;"/>
+            </ui:VisualElement>
+        </ui:VisualElement>
         <ui:VisualElement name="bug-area" style="flex-grow: 1; overflow: hidden;"/>
     </ui:VisualElement>
 </ui:UXML>

@@ -1,0 +1,7 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" authoring-id="1933731679" editor-extension-mode="False">
+    <Style src="project://database/Assets/Screen/ScreenUI.uss?fileID=7433441132597879392&amp;guid=0676d2470d88a5643b3ce478867c33fa&amp;type=3#ScreenUI"/>
+    <ui:VisualElement name="release-ready-content" class="window-content" style="width: 184px; height: 50px; flex-shrink: 0;">
+        <ui:Label name="release-status" text="Release build ready."/>
+        <ui:Button name="publish" text="Publish" class="desktop-button"/>
+    </ui:VisualElement>
+</ui:UXML>
