@@ -103,16 +103,31 @@ public class Desktop : MonoBehaviour {
         compile.clicked += () => modProject.Compile();
         modDeveloper.Q<Button>("scan-again").clicked += () => modProject.Compile();
 
+        Button spray = debug.Q<Button>("bug-spray");
+        spray.text = $"Bug spray ({modProject.SprayDuration}s, 1 per run)";
+        spray.clicked += () => {
+            modProject.SprayBugs();
+            spray.Displayed = false;
+        };
+
+        Label sprayTimer = debug.Q<Label>("spray-timer");
+        int secondsLeft = 0;
         VisualElement heatBar = debug.Q("heat-level");
         bugArea.schedule.Execute(() => {
             if (!isActiveAndEnabled || !modDeveloper.Displayed || modProject.CurrentStage != ModProject.Stage.Debugging)
                 return;
 
+            if (secondsLeft != modProject.SpraySecondsLeft) {
+                secondsLeft = modProject.SpraySecondsLeft;
+                sprayTimer.Displayed = secondsLeft > 0;
+                sprayTimer.text = $"Slowed {secondsLeft}s";
+            }
+
             heatBar.style.width = Mathf.Round(modProject.Heat * heatBar.parent.contentRect.width);
             heatBar.EnableInClassList("hot", modProject.Heat >= 0.7f);
 
             for (int i = bugArea.childCount - 1; i >= 0; i--) {
-                if (bugArea[i] is ScreenBug bug && !bug.UpdateBug(Time.time, bugArea.contentRect.size))
+                if (bugArea[i] is ScreenBug bug && !bug.UpdateBug(modProject.BugTime, bugArea.contentRect.size))
                     bug.RemoveFromHierarchy();
             }
 
@@ -161,6 +176,7 @@ public class Desktop : MonoBehaviour {
             return;
 
         modDeveloper.Add(debug);
+        debug.Q<Button>("bug-spray").Displayed = !modProject.SprayUsed;
         debug.Q<Label>("pass-number").text = $"PASS {modProject.Pass}/{ModProject.PassCount}";
         Label bugCount = debug.Q<Label>("bug-count");
         VisualElement bugArea = debug.Q("bug-area");

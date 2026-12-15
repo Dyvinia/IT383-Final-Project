@@ -1,8 +1,10 @@
 <ui:UXML xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" authoring-id="521245523" editor-extension-mode="False">
     <Style src="project://database/Assets/Screen/ScreenUI.uss?fileID=7433441132597879392&amp;guid=0676d2470d88a5643b3ce478867c33fa&amp;type=3#ScreenUI"/>
     <ui:VisualElement name="debug-content" class="window-content" style="width: 218px; height: 110px; flex-shrink: 0;">
-        <ui:VisualElement name="debug-status" style="flex-direction: row; align-items: center; justify-content: space-between;">
+        <ui:VisualElement name="debug-status" style="height: 17px; flex-direction: row; align-items: center; justify-content: space-between;">
             <ui:Label name="bug-count" text="Click bugs (5 left)" class="small-text"/>
+            <ui:Button name="bug-spray" text="Bug spray (2s, 1 per run)" class="desktop-button" style="margin: 0 0 3px;"/>
+            <ui:Label name="spray-timer" text="Slowed 2s" style="display: none; color: rgb(130, 208, 255);"/>
             <ui:Label name="pass-number" text="PASS 1/2" class="small-text"/>
         </ui:VisualElement>
         <ui:VisualElement name="heat-status" style="flex-direction: row; align-items: center; justify-content: space-between; margin-bottom: 4px;">

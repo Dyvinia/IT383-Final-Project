@@ -35,20 +35,20 @@ public class ScreenBug : VisualElement {
         });
     }
 
-    public bool UpdateBug(float time, Vector2 area) {
+    public bool UpdateBug(float bugTime, Vector2 area) {
         if (hitTime >= 0) {
-            float age = time - hitTime;
+            float age = Time.time - hitTime;
             style.opacity = 1f - Mathf.InverseLerp(0.35f, FadeDuration, age);
             return age < FadeDuration;
         }
         if (area.x <= Size || area.y <= Size)
             return true;
 
-        float phase = time * speed + index * 2.4f;
+        float phase = bugTime * speed + index * 2.4f;
         style.left = Mathf.Round((0.5f + 0.45f * Mathf.Sin(phase)) * (area.x - Size));
         style.top = Mathf.Round((0.5f + 0.42f * Mathf.Sin(phase * 1.37f + index)) * (area.y - Size));
         style.rotate = new Rotate(new Angle(Mathf.Cos(phase) >= 0 ? 90 : -90));
-        EnableInClassList("bug-step", Mathf.FloorToInt(time * 12) % 2 != 0);
+        EnableInClassList("bug-step", Mathf.FloorToInt(bugTime * 12) % 2 != 0);
         return true;
     }
 }

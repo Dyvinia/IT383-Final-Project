@@ -16,6 +16,8 @@ public class DeskCamera : MonoBehaviour {
     public float FocusAngle = 15;
     public float RoomAngle = 40;
 
+    public float RightClickZoomAmount = 2;
+
     [Range(0, 1)] public float EdgeSensitivity = 0.2f;
     [Range(0, 0.5f)] public float EdgeZone = 0.05f;
     [Min(0)] public float ReleaseStretch = 0.15f;
@@ -35,6 +37,7 @@ public class DeskCamera : MonoBehaviour {
     bool pullingFromScreen;
     bool releasedFromScreen;
     float edgeResistance;
+    float currentZoom;
 
 
     float RoomLookAmount {
@@ -66,6 +69,7 @@ public class DeskCamera : MonoBehaviour {
         releasedFromScreen = false;
         neutralRotation = Quaternion.LookRotation(Screen.position - transform.position);
         transform.rotation = neutralRotation;
+        currentZoom = 1;
         view.fieldOfView = FocusedFov;
         CaptureMouse();
 
@@ -100,7 +104,7 @@ public class DeskCamera : MonoBehaviour {
         }
 
         Vector2 delta = Mouse.current?.delta.ReadValue() ?? Vector2.zero;
-        float sensitivity = Mathf.Lerp(FocusedSensitivity, RoomSensitivity, RoomLookAmount);
+        float sensitivity = Mathf.Lerp(FocusedSensitivity, RoomSensitivity, RoomLookAmount) * currentZoom;
         if (pullingFromScreen)
             sensitivity *= Mathf.Lerp(1, EdgeSensitivity, edgeResistance);
         look.x = Mathf.Clamp(look.x + delta.x * sensitivity, -100, 170);
@@ -109,8 +113,10 @@ public class DeskCamera : MonoBehaviour {
 
         UpdateScreenPointer();
         float targetFov = Mathf.Lerp(FocusedFov, RoomFov, RoomLookAmount);
+        float targetZoom = Mouse.current?.rightButton.isPressed == true ? 1 / RightClickZoomAmount : 1;
         float blend = 1f - Mathf.Exp(-8f * Time.unscaledDeltaTime);
-        view.fieldOfView = Mathf.Lerp(view.fieldOfView, targetFov, blend);
+        currentZoom = Mathf.Lerp(currentZoom, targetZoom, blend);
+        view.fieldOfView = Mathf.Lerp(view.fieldOfView, targetFov * targetZoom, blend);
     }
 
     private void UpdateScreenPointer() {

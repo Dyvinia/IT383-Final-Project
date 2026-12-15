@@ -20,6 +20,9 @@ public class ModProject : MonoBehaviour {
     public float CoolingPerSecond = 0.42f;
     public float CoolingPerBug = 0.15f;
 
+    public int SprayDuration = 2;
+    public float SpraySlowdown = 0.75f;
+
     public Light TowerGlow;
     public Light WallGlow;
 
@@ -32,7 +35,12 @@ public class ModProject : MonoBehaviour {
     public int BugsRemaining { get; private set; }
     public float Heat { get; private set; }
 
+    public bool SprayUsed => sprayedAt.HasValue;
+    public int SpraySecondsLeft => sprayedAt is float start ? Mathf.Max(0, Mathf.CeilToInt(start + SprayDuration - Time.time)) : 0;
+    public float BugTime => sprayedAt is float start ? Time.time - Mathf.Min(Time.time - start, SprayDuration) * SpraySlowdown : Time.time;
+
     readonly bool[] fixedBugs = new bool[MaxBugs];
+    float? sprayedAt;
     float towerIntensity;
     float wallIntensity;
 
@@ -89,6 +97,8 @@ public class ModProject : MonoBehaviour {
         SetStage(Stage.Debugging);
     }
 
+    public void SprayBugs() => sprayedAt ??= Time.time;
+
     public bool IsBugFixed(int bug) => fixedBugs[bug];
 
     public void FixBug(int bug) {
@@ -116,6 +126,7 @@ public class ModProject : MonoBehaviour {
 
         ProjectName = "";
         Pass = 0;
+        sprayedAt = null;
         BugsRemaining = 0;
         Heat = 0f;
         Array.Clear(fixedBugs);
