@@ -2,6 +2,7 @@ using UnityEngine;
 using UnityEngine.UIElements;
 
 [RequireComponent(typeof(DeskCamera))]
+[RequireComponent(typeof(ModProject))]
 public class Desktop : MonoBehaviour {
     public VisualTreeAsset DebugWindow;
 
@@ -45,9 +46,16 @@ public class Desktop : MonoBehaviour {
             startMenu.Displayed = !startMenu.Displayed;
         };
 
+        TextField projectNameInput = modDeveloper.Q<TextField>("project-name");
         startMenu.Q<Button>("open-modding").clicked += () => {
             startMenu.Displayed = false;
             modDeveloper.Displayed = true;
+            if (modProject.CurrentStage == ModProject.Stage.Desktop) {
+                projectNameInput.schedule.Execute(() => {
+                    projectNameInput.Focus();
+                    projectNameInput.SelectAll();
+                });
+            }
         };
 
         modDeveloper.Q<Button>("window-close").clicked += () => {
@@ -56,7 +64,6 @@ public class Desktop : MonoBehaviour {
 
         VisualElement project = modDeveloper.Q("project");
         currentWindow = modDeveloper.Q("new-project");
-        TextField projectNameInput = modDeveloper.Q<TextField>("project-name");
         string defaultProjectName = projectNameInput.value;
         Button createButton = modDeveloper.Q<Button>("create-project");
         projectNameInput.SetValueWithoutNotify(typedProjectName ?? defaultProjectName);
@@ -70,6 +77,10 @@ public class Desktop : MonoBehaviour {
         modDeveloper.Q<Button>("start-over").clicked += () => {
             projectNameInput.value = defaultProjectName;
             modProject.StartOver();
+            projectNameInput.schedule.Execute(() => {
+                projectNameInput.Focus();
+                projectNameInput.SelectAll();
+            });
         };
 
         modDeveloper.Q<Button>("compile-release").clicked += () => modProject.Compile();

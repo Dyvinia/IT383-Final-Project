@@ -36,6 +36,8 @@ public class ScreenLight : MonoBehaviour {
         screenLight.color = target.maxColorComponent > 0.00001f ? (current / target.maxColorComponent).gamma : Color.black;
         screenLight.intensity = target.maxColorComponent * MaxIntensity;
 
+        screenLight.color = new(screenLight.color.r * 0.95f, screenLight.color.g * 1, screenLight.color.b * 1.05f);
+
         Color.RGBToHSV(screenLight.color, out float h, out float s, out float v);
         s = Mathf.Clamp01(s * Saturation);
         screenLight.color = Color.HSVToRGB(h, s, v);

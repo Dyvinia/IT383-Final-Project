@@ -103,8 +103,8 @@ public class DeskCamera : MonoBehaviour {
         float sensitivity = Mathf.Lerp(FocusedSensitivity, RoomSensitivity, RoomLookAmount);
         if (pullingFromScreen)
             sensitivity *= Mathf.Lerp(1, EdgeSensitivity, edgeResistance);
-        look.x = Mathf.Clamp(look.x + delta.x * sensitivity, -120, 120);
-        look.y = Mathf.Clamp(look.y - delta.y * sensitivity, -70, 70);
+        look.x = Mathf.Clamp(look.x + delta.x * sensitivity, -100, 170);
+        look.y = Mathf.Clamp(look.y - delta.y * sensitivity, -75, 75);
         transform.rotation = neutralRotation * Quaternion.Euler(look.y, look.x, 0f);
 
         UpdateScreenPointer();
