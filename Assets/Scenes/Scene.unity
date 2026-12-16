@@ -337,7 +337,9 @@ MonoBehaviour:
   FirstPassHeatPerSecond: 0.05
   SecondPassHeatPerSecond: 0.067
   CoolingPerSecond: 0.45
-  CoolingPerBug: 0.15
+  CoolingPerBug: 0.05
+  SprayDuration: 2
+  SpraySlowdown: 0.75
   TowerGlow: {fileID: 450753650}
   WallGlow: {fileID: 450753653}
 --- !u!114 &450753647
